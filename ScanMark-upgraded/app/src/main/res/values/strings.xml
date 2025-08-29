@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ScanMark</string>
+    <string name="share">Share</string>
+    <string name="generate_pdf">Generate PDF</string>
+    <string name="preview">Preview</string>
+    <string name="save_template">Save as Template</string>
+</resources>
